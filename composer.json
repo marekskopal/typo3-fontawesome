@@ -1,7 +1,7 @@
 {
     "name": "marekskopal/typo3-fontawesome",
     "type": "typo3-cms-extension",
-    "description": "Includes Font Awesome in your TYPO3 website.",
+    "description": "Font Awesome - Includes Font Awesome in your TYPO3 website.",
     "homepage": "https://marekskopal.com",
     "authors": [
         {
@@ -33,7 +33,11 @@
     },
     "extra": {
         "typo3/cms": {
-            "extension-key": "ms_fontawesome"
+            "extension-key": "ms_fontawesome",
+            "version": "1.0.0",
+            "Package": {
+                "providesPackages": {}
+            }
         }
     },
     "config": {
