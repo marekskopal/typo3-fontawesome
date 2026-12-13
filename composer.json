@@ -34,7 +34,7 @@
     "extra": {
         "typo3/cms": {
             "extension-key": "ms_fontawesome",
-            "version": "1.0.0",
+            "version": "1.1.2",
             "Package": {
                 "providesPackages": {}
             }
